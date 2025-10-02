@@ -1,2 +1,0 @@
-# carliane
-para a gata
